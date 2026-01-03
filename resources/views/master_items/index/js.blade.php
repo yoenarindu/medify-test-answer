@@ -44,9 +44,12 @@
                     var harga_jual = item.harga_beli + item.harga_beli * item.laba / 100;
                     harga_jual = Math.round(harga_jual)
                     var kode = item.kode;
+                    var foto = item.foto ? '/storage/' + item.foto : 'https://via.placeholder.com/100';
 
                     var html = `<a href="{{url('master-items/view/')}}/` + kode + `" class="btn btn-primary">View</a>`
 
+                    html += `<div class="mt-2"><img src="` + foto + `" alt="Foto Item" style="max-width: 100px;"></div>`
+                    
                     $.each(item, function(obj_name, obj_value) {
                         if (obj_name == 'laba') return false;
                         array_temp.push(obj_value)

@@ -4,9 +4,15 @@
 <div class="container">
     <div class="row justify-content-center">
         <div class="col-md-8">
+            <div class="mb-e">
+                <a href="{{route('master_items.categories.index')}}" class="btn btn-primary">CAtegory</a>
+            </div>
             <div class="form-group mb-2">
                 <a href="{{url('master-items/form/new')}}" class="btn btn-secondary">+ Master Items Baru</a>
             </div>
+            <a href="{{ url('/master-items/export/excel') }}" class="btn btn-success">
+                Download Excel
+            </a>
             <div class="card">
                 <div class="card-header">Daftar Master Items</div>
 
